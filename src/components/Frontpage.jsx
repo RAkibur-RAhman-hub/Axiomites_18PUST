@@ -8,7 +8,7 @@ import Axiomites from './Axiomites.jsx'
 import Home from './Home.jsx'
 import Footer from './Footer.jsx'
 
-const Frontpage = () => {
+const Frontpage = (props) => {
     const [isLoading, setIsLoading] = useState(true);
 
     useEffect(() => {
@@ -31,7 +31,7 @@ const Frontpage = () => {
         <Navbar />
         <Routes>
             <Route path='/' element={<Home/>}/>
-            <Route path='/axiomites' element={<Axiomites />} />
+            <Route path='/axiomites' element={<Axiomites user={props.user}/>} />
         </Routes>
 
        <Footer />
