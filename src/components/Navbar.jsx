@@ -13,7 +13,7 @@ const Navbar = () => {
 
   return (
     <div>
-      <nav className="bg-gray-800 text-white p-4 m-2 rounded-2xl">
+      <nav className="bg-gray-800 text-white p-4 m-2 rounded-2xl shadow-md">
         <div className="ml-5">
           <div className="flex justify-between items-center">
             <div className=""><img src={Axio} alt=""  className='h-10 w-10 rounded-full '/></div>

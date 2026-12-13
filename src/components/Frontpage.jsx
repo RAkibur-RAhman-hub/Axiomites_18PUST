@@ -25,7 +25,7 @@ const Frontpage = () => {
             </div>
         )
     }
-
+    
   return (
     <div>
         <Navbar />

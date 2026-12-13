@@ -17,7 +17,7 @@ const Home = () => {
                 <div></div>
                 <div></div>
                 </div>
-            <div className="card-body bg-gray-700 rounded-2xl w-50">
+            <div className="card-body bg-gray-700 rounded-2xl w-full max-w-xl">
                 <p className='font-bold text-mauve-400 text-xl px-7'>
                     Welcome to the digital home of the 18th Batch, Department of Information & Communication Engineering (ICE) at PUST. Excellence, Innovation, and Unity.
                 </p>
