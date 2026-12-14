@@ -1,4 +1,8 @@
 import React from 'react'
+import { Smartphone } from 'lucide-react';
+import { FaFacebook } from "react-icons/fa";
+import { BiLogoGmail } from "react-icons/bi";
+import { FaGithub } from "react-icons/fa";
 
 const Card = (props) => {
   return (
@@ -16,11 +20,11 @@ const Card = (props) => {
                 <p className= 'break-words font-medium text-gray-600'>
                   {props.userAddress}
                 </p>
-                <p className=" font-semibold">{props.userPhone}</p>
+                <p className=" font-semibold"><Smartphone size={25} strokeWidth={1.75} />{props.userPhone}</p>
                 <div className="card-actions  mt-auto flex flex-nowrap justify-between items-center gap-1.5 ">
-                  <button className="btn btn-primary">Watch</button>
-                  <button className="btn btn-primary">Watch</button>
-                  <button className="btn btn-primary">Watch</button>
+                  <button className="btn btn-primary"><a href={props.userFb} target="_blank" rel="noopener noreferrer"><FaFacebook className='w-5 h-5' /></a></button>
+                  <button className="btn btn-primary"><BiLogoGmail className='w-5 h-5' /></button>
+                  <button className="btn btn-primary"><FaGithub className='w-5 h-5' /></button>
                 </div>
               </div>
             </div>
