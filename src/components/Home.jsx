@@ -1,4 +1,5 @@
 import React from 'react'
+import Group from './Grp_photo.jpeg'
 
 const Home = () => {
   return (
@@ -6,7 +7,7 @@ const Home = () => {
         <div className="card lg:card-side bg-base-100 shadow-sm gap-23">
                <div className="hover-3d">
                 <figure className=" rounded-2xl">
-                    <img src="https://img.daisyui.com/images/stock/creditcard.webp" alt="3D card" className='w-220 h-140' />
+                    <img src={Group} alt="3D card" className='w-220 h-140' />
                 </figure>
                 <div></div>
                 <div></div>
