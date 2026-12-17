@@ -27,12 +27,14 @@ const Frontpage = (props) => {
     }
     
   return (
-    <div>
+    <div className='min-h-screen w-full flex flex-col'>
         <Navbar />
-        <Routes>
-            <Route path='/' element={<Home/>}/>
-            <Route path='/axiomites' element={<Axiomites user={props.user}/>} />
-        </Routes>
+        <main className='flex-1'>
+            <Routes>
+                <Route path='/' element={<Home/>}/>
+                <Route path='/axiomites' element={<Axiomites user={props.user}/>} />
+            </Routes>
+        </main>
 
        <Footer />
 
